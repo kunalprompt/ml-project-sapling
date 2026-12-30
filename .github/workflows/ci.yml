@@ -1,4 +1,3 @@
-cat > .github/workflows/ci.yml <<'EOF'
 name: ML Project CI
 
 on:
@@ -44,4 +43,3 @@ jobs:
       - name: Run tests
         run: |
           pytest -q
-EOF
