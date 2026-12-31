@@ -1,4 +1,4 @@
-# vendor-demand-forecasting
+# ml-project-sapling
 
 ### Project Structure Setup
 mkdir -p .github/workflows \
